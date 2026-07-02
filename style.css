@@ -1,0 +1,25 @@
+/*Global Background Set Up*/
+body{
+    background-color: #ffeef2;
+    color: #4a3b40;
+    font-family: Garamond, "Times New Roman", serif;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+/*Styling Navigational Header*/
+#navigation-header{
+    background-color: rgb(167, 255, 226);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 15px;
+    box-shadow: 0 2px 10px rgba(74, 59, 64, 0.05);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
