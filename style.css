@@ -23,3 +23,26 @@ body{
     align-items: center;
     gap: 30px;
 }
+
+/*Styling Navigational Links*/
+.navigation-link{
+    text-decoration: none;
+    color: #9c6c7d;
+    font-weight: bold;
+    transition: color 0.2s ease;
+}
+
+.navigation-link:hover{
+    color: #32a1b9;
+}
+
+/*Styling Text Elements*/
+h3{
+    font-size: 1.5em;
+    text-align: center;
+}
+
+p{
+    font-size: 1.1em;
+    line-height: 1.6;
+}
