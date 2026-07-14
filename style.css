@@ -46,3 +46,44 @@ p{
     font-size: 1.1em;
     line-height: 1.6;
 }
+
+/*Styling Elements*/
+img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+}
+
+
+section{
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    background-color: #fff0f5;
+}
+
+/*Style Wishlist Section*/
+.wishlist-section{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    flex-direction: row;
+}
+
+.wishlist-card{
+    background-color: #ffffff;
+    border: 1px solid #9c6c7d;
+    border-radius: 16px;
+    padding: 20px;
+    width: 220px;
+    box-shadow: 0 10px 25px rgba(74, 59, 64, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.wishlist-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(74, 59, 64, 0.1);
+}
