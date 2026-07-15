@@ -74,7 +74,7 @@ section{
 }
 
 .wishlist-card{
-    background-color: #ffffff;
+    background-color: #fce8e8;
     border: 1px solid #9c6c7d;
     border-radius: 16px;
     padding: 20px;
@@ -86,4 +86,14 @@ section{
 .wishlist-card:hover{
     transform: translateY(-5px);
     box-shadow: 0 15px 30px rgba(74, 59, 64, 0.1);
+}
+
+/*Style Main Image*/
+.main-image{
+    width: 50%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(74, 59, 64, 0.08);
+    margin-top: 20px;
 }
