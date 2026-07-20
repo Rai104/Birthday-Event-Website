@@ -97,3 +97,32 @@ section{
     box-shadow: 0 10px 25px rgba(74, 59, 64, 0.08);
     margin-top: 20px;
 }
+
+/*Style Event Images*/
+.event-image{
+    width: 150%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(74, 59, 64, 0.08);
+    margin-top: 20px;
+}
+
+#event-pics{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+/*Style Wishlist Buttons*/
+.wishlist-button{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #69064a;
+    color: #bcfff4;
+    text-decoration: none;
+    border-radius: 40px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
