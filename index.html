@@ -40,7 +40,7 @@
 
     <section id="gift-wishlists">
         <h3>Gift Ideas</h3>
-        <p>Check out my gift wishlist for some inspiration!</p>
+        <p class="center-p">Check out my gift wishlist for some inspiration!</p>
         <div class="wishlist-section">
             <div class="wishlist-card">
                 <h4>Barreda Mary Jane Sneaker</h4>
@@ -67,7 +67,22 @@
 
     <section id="rsvp">
         <h3>RSVP</h3>
-        <p>Reserve your spot and join me for a fun-filled birthday celebration!</p>
+        <p class="center-p">Reserve your spot and join me for a fun-filled birthday celebration!</p>
+        <form id="rsvp-form">
+
+            <label for="name">Name:</label>
+            <input type="text" id="name" placeholder="Your Name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Your Email" required>
+
+            <label for="attending">Will you be attending?</label>
+            <select id="attending" required>
+                <option value="yes">Yes, I will be there!</option>
+                <option value="no">No, I cannot make it.</option>
+            </select>
+
+            <button type="submit" id="rsvp-button">Submit RSVP</button>
+        </form>
     </section>
 
 

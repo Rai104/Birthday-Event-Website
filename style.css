@@ -121,8 +121,44 @@ section{
     display: inline-block;
     padding: 10px 20px;
     background-color: #69064a;
-    color: #bcfff4;
+    color: #e4fefa;
     text-decoration: none;
     border-radius: 40px;
     transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+/*Style Wishlist Buttons Hover Effect*/
+.wishlist-button:hover{
+    background-color: #d683b5;
+    transform: translateY(-3px);
+}
+
+/*Style RSVP Submit Button*/
+#rsvp-button{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #69064a;
+    color: #e4fefa;
+    text-decoration: none;
+    border-radius: 40px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+#rsvp-button:hover{
+    background-color: #d683b5;
+    transform: translateY(-3px);
+}
+
+/*Style RSVP Form*/
+#rsvp-form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.center-p{
+    font-size: 1.1em;
+    text-align: center;
 }
