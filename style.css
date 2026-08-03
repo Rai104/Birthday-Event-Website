@@ -162,3 +162,33 @@ section{
     font-size: 1.1em;
     text-align: center;
 }
+
+/*Style the glitter particles*/
+.glitter {
+    position:fixed;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 9999;
+    animation: floatUpAndFade 1s forwards ease-out;
+}
+
+@keyframes floatUpAndFade {
+    0% {
+        transform: translate(0,0) scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(var(--x), -80px) scale(0);
+        opacity: 0;
+    }
+}
+
+/*Style the form response message*/
+#form-response {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 1.1em;
+    color: #4a3b40;
+}
